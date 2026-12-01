@@ -1,10 +1,16 @@
 {
   "client_id": "https://cdn.jsdelivr.net/gh/bione-dev/bione-dev@main/craft-anything/forgegui-client.json",
   "client_name": "Craft Anything",
-  "client_uri": "https://github.com/storytold/craft-anything",
-  "redirect_uris": ["http://127.0.0.1:53682/callback"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "http://127.0.0.1:53682/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "scope": "generation:write generation:read"
 }
